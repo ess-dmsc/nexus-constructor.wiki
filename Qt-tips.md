@@ -20,7 +20,7 @@ class Person(QObject):
 
 ```
 
-_Note: Lambdas could also be used for your "getter" and "setter" functions._
+
 
 `Person` can be registered as part of a module by using `qmlRegisterType` where the application is started. This module can then be imported in QML and our class can be used as a QML type.
 
@@ -86,6 +86,8 @@ class Person(QObject):
     # Mood property to be accessed to and from QML and Python.
     mood = Property(str, getMood, setMood, notify=moodChanged)
 ```
+
+_Note: Lambdas could also be used for your "getter" and "setter" functions._
 
 This little QML application consists of:
 - A text label, containing the `Person`'s current mood,
