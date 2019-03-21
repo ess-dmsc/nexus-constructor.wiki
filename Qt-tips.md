@@ -220,10 +220,24 @@ Full code for this example is available [here](https://github.com/rerpha/personq
 
 
 
-
-
 ## Slots
 
+Slots can be connected with Signals through QML and Python so that data can be passed around between files without having to bind properties together. They are essentially equivalent to callbacks, except the caller(Signal) doesn't care about the function(Slot) as they are loosely coupled - A Slot is connected to a Signal, but not the other way around.
+
+They can also be used to call Python functions on QObjects, by decorating the function with `@Slot()` and filling the parameters with qml types, such as int, string, "QVariant". 
+
+```python
+@Slot(str)
+def print_something(text):
+  print(text)
+```
+
+```QML
+SomeObject {
+  id: something
+  onCompleted: print_something("hello")
+} // SomeObject
+
+```
 
 ## Roles
-
