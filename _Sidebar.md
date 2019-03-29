@@ -1,7 +1,19 @@
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+- [Developer Notes](Developer-Notes)
+   - [Python + QML](Developer-Notes#python-and-qml)
+   - [JSON Formats](Developer-Notes#json-formats)
+   - [Custom Objects](Developer-Notes#custom-objects)
+   - [Custom Validators](Developer-Notes#custom-validators)
+- [QML Guide](qml-guide)
+   - [Sizing](QML-Guide#sizing)
+   - [Positioning](QML-Guide#positioning)
+   - [Functions](Qt-Guide#functions)
+   - [Singletons](Qt-Guide#singletons)
+   - [Custom Objects](Qt-Guide#custom-objects)
+   - [Basic Validators](Qt-Guide#basic-validators)
+- [Qt Guide](Qt-Guide)
+   - [QObjects](Qt-Guide#qobjects)
+   - [Properties](Qt-Guide#properties)
+   - [Signals](Qt-Guide#signals)
+   - [Slots](Qt-Guide#slots)
+   - [Roles](Qt-Guide#roles)
+   - [Custom Validators](Qt-Guide#custom-validators)
