@@ -22,3 +22,4 @@ This wiki consists of two main sections:
    - [Singletons](Qt-Guide#singletons)
    - [Creating Custom Objects](Qt-Guide#creating-custom-objects)
    - [Positioning](Qt-Guide#positioning)
+- [QML Guide](qml-guide)
