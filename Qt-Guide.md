@@ -1,4 +1,4 @@
-# Qt Tips and tricks 
+# Qt Tips and Tricks 
 
 This page contains definitions and examples of how to use several features in Qt for Python. 
 
