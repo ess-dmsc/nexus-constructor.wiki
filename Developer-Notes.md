@@ -1,12 +1,10 @@
-## Developer Notes
-
 The Nexus Constructor uses a Qt-QML UI through the 'Qt for Python' (aka
 'PySide2') bindings. While not as widely used as the PyQt5 library, it is an
 official set of bindings produced by Qt, and most existing examples in PyQt5,
 can be adapted with fairly little effort. Most methods are also named similarly
 enough that c++ examples can be extremely useful too.
 
-### Python and QML
+## Python and QML
 
 The data classes that internally model an instrument's geometry are found in the
 `nexus_constructor.data_model` module. The data that these classes contain is
@@ -37,7 +35,7 @@ ListView {
 Methods in custom QML/python classes can be made callable using
 [slot and signal annotations](https://wiki.qt.io/Qt_for_Python_Signals_and_Slots)
 
-### QML sizing
+## QML sizing
 
 Each item in QML has two sets of sizing properties.
 
@@ -71,7 +69,7 @@ width.
 Were just width properties to be used, a qml binding loop error would occur, as
 width would be in a circular dependency with the width of its parent item.
 
-### JSON formats
+## JSON formats
 
 The NeXus Constructor supports two different json formats, each with a
 different purpose.
@@ -100,9 +98,9 @@ These packages expose the following methods:
  populates a model with data from a json_object, which can be obtained from the
  load methods in python's `json` package
 
-### Validator Overview
+## Validator Overview
 
-#### UnitValidator
+### UnitValidator
 
 The `UnitValidator` uses the `pint` library to check if a text input matches a valid unit of length. It will return `QValidator.Intermediate` and emit the `ValidationFailed` signal if:
 - the input could not be converted to a known unit
@@ -114,8 +112,8 @@ Some of these inputs are required because `pint` is flexible about what it regar
 
 If the input passes all of the above checks then the `UnitValidator` will return `QValidator.Acceptable` and emit the `ValidationSuccess` signal.
 
-## Adding Geometries
+# Adding Geometries
 
-### Unit Conversion
+## Unit Conversion
 
 The program is capable of taking inputs such as "meter," "metre," "m," etc and recognising that these mean the same thing. This gives the user more leeway when giving units. The conversion is carried out by viewing meters as the default unit of length and multiplying the relevant values by length in meters. For example, loading a geometry in centimeters will result in its points being multiplied by 0.01.
