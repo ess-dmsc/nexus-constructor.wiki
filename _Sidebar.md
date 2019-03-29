@@ -10,7 +10,7 @@
 - [Singletons](QML-Guide#singletons)
 - [Custom Objects](QML-Guide#custom-objects)
 - [Basic Validators](QML-Guide#basic-validators)  
-## [Qt Guide](Qt-Guide)
+## [Qt Guide](Qt-for-Python-Guide)
 - [QObjects](Qt-Guide#qobjects)
 - [Properties](Qt-Guide#properties)
 - [Signals](Qt-Guide#signals)
