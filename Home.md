@@ -1,8 +1,8 @@
 Welcome to the NeXus Constructor wiki!
 
-This Wiki consists of two main sections:
+This wiki consists of two main sections:
 - **Developer Notes** - a resource that aims to compile and explain noteworthy features (or quirks) of the program so that developers know what they're working with.
-- **Qt Guide** - A tutorial/tips and tricks resource for QML.
+- **Qt Guide** - a tutorial/tips and tricks resource for QML.
 
 ## Contents
 - [Developer Notes](https://github.com/ess-dmsc/nexus-constructor/wiki/Developer-Notes)
