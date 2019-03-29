@@ -242,7 +242,7 @@ SomeObject {
 
 TODO.
 
-## Creating Custom Validators
+## QValidators
 
 The example below shows what a custom validator might look like. All Validators must implement a `validate` function where the first argument is the input provided by the user.
 
