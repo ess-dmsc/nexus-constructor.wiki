@@ -75,7 +75,7 @@ property alias editorWidth: field.width
 property alias validator: field.validator
 property alias readOnly: field.readOnly
 ```
-Note: Setting `readOnly` to true is helpful in the case of things such as file selection where you only want the contents of the box to be changed by a `FileDialog` or something else in QML. Modifying the text can still be achieved programmatically.
+Note: Setting `readOnly` to true is helpful in the case of things such as file selection where you only want the contents of the box to be changed by a `FileDialog` or something else in QML. Modifying the text can still be achieved programmatically in `readOnly` mode.
 
 ### ActiveScrollBar
 
