@@ -18,4 +18,4 @@
       - [Slots](Qt-for-Python-Guide#slots)
       - [Roles](Qt-for-Python-Guidee#roles)
    - [Custom Validators](Qt-for-Python-Guide#custom-validators)
-5. [**UI Tests**][ui-tests]
+5. [**UI Tests**](ui-tests)
