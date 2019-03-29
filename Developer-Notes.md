@@ -62,6 +62,8 @@ These packages expose the following methods:
 
 ## Custom Validators
 
+The custom validators used in this program allow the input to a `TextField` or a similar Item to be checked against certain conditions. Should these conditions fail, then a message can be sent to QML informing the user that the input provided is invalid. This section describes the custom validators used in the NeXus constructor and their purpose.
+
 ### UnitValidator
 
 The `UnitValidator` uses the `pint` library to check if a text input matches a valid unit of length. It will return `QValidator.Intermediate` and emit the `ValidationFailed` signal if:
