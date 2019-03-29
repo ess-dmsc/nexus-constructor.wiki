@@ -66,6 +66,17 @@ These packages expose the following methods:
 
 The [LabeledTextField](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/LabeledTextField.qml) consists of a `TextField` and a `Label` bundled into one item.
 
+Its fields can be accessed via the following aliases:
+
+```qml
+    property alias labelText: label.text
+    property alias editorText: field.text
+    property alias editorWidth: field.width
+    property alias validator: field.validator
+    property alias readOnly: field.readOnly
+```
+Note: Setting `readOnly` to true is helpful in the case of things such as file selection where you only want the contents of the box to be changed by a `FileDialog` or something else in QML. Modifying the text can still be achieved programmatically.
+
 ### ActiveScrollBar
 
 ## Custom Validators in the NeXus Constructor
