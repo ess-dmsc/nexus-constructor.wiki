@@ -36,11 +36,20 @@ width would be in a circular dependency with the width of its parent item.
 
 ## Positioning
 
+### Anchors
+### Layouts
+
 ## Functions
+
+Stuff about functions goes here.
 
 ## Singletons
 
+Singletons can be used to create global variables.
+
 ## Custom Items
+
+Creating custom items can be done by...
 
 ## Basic Validators
 
