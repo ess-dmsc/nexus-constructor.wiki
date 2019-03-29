@@ -49,7 +49,7 @@ app.exec_()
 In the case there are multiple QML files involved, you can use a resource folder, but in this case we don't need to use that as we're only using one QML file: `view.qml`
 
 
-## Properties
+### Properties
 
 The `Person` class shown above has a string property called "mood", defined like this: 
 
@@ -171,7 +171,7 @@ Text {
 
 this can then be accessed (and set!) from anywhere in the QML (even if in a different file) by using `currentMood.mood`
 
-## Signals
+### Signals
 
 A Signal is a way to tell QML that something has happened or that some data should be passed around. Most QML native types, such as button, have their own signals already bundled in. In `Button`'s case, there is an `onClicked` signal which is triggered when the button is clicked. We can use this signal to define behaviour for another component. 
 
@@ -218,7 +218,7 @@ Full code for this example is available [here](https://github.com/rerpha/personq
 
 
 
-## Slots
+### Slots
 
 Slots can be connected with Signals through QML and Python so that data can be passed around between files without having to bind properties together. They are essentially equivalent to callbacks, except the caller(Signal) doesn't care about the function(Slot) as they are loosely coupled - A Slot is connected to a Signal, but not the other way around.
 
@@ -238,7 +238,7 @@ SomeObject {
 
 ```
 
-## Roles
+### Roles
 
 TODO.
 
