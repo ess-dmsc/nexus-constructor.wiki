@@ -1,6 +1,6 @@
 Welcome to the NeXus Constructor wiki!
 
-The Nexus Constructor uses a Qt-QML UI through the 'Qt for Python' (aka'PySide2') bindings. While not as widely used as the PyQt5 library, it is an official set of bindings produced by Qt.
+The Nexus Constructor uses a Qt-QML UI through the 'Qt for Python' (aka'PySide2') bindings. It is an official set of bindings produced by Qt.
 
 This wiki consists of three main sections:
 - **Developer Notes** - a resource that aims to compile and explain noteworthy features (or quirks) of the program so that developers know what they're working with. Consult this to get a general view of the program.
