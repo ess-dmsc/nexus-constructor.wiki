@@ -91,3 +91,13 @@ The `UnitValidator` uses the `pint` library to check if a text input matches a v
 Some of these inputs are required because `pint` is flexible about what it regards as an acceptable physical quantity object. If given an empty string, `pint` will convert this to `1 dimensionless` instead of throwing an Exception. This behaviour can then cause problems if a `dimensionless` object is allowed to propagate further into the program and be passed to functions that assume it is a length. In light of this, some care may be required when using `pint` for checking lengths as you might assume it will reject inputs that it is actually able to accept. 
 
 If the input passes all of the above checks then the `UnitValidator` will return `QValidator.Acceptable` and emit the `ValidationSuccess` signal.
+
+## Singletons
+
+### ValidUnits
+
+Contains a bool that defaults to False. This is only set to True if a user enters something in the "Give Units" window that can be interpreted a valid unit of length. If this Fails and the user still presses OK then they will see a message instructing them to correct their input.
+
+### GeometryFileSelected (this hasn't been merged yet)
+
+Set to False when the Mesh option is selected when adding a geometry. Is set to True after a file is selected with the FileDialog. If a user attempts to "Add" a mesh without selecting a file then this is used to display a warning message.
