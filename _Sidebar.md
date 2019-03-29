@@ -4,7 +4,7 @@
    - [JSON Formats](Developer-Notes#json-formats)
    - [Custom Items](Developer-Notes#custom-items)
    - [Custom Validators](Developer-Notes#custom-validators)  
-      - [Unit Validator](Developer-Notes#unit-validator)  
+      - [Unit Validator](Developer-Notes#unitvalidator)  
 3. [**QML Guide**](qml-guide)
    - [Sizing](QML-Guide#sizing)
    - [Positioning](QML-Guide#positioning)
