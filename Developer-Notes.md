@@ -60,9 +60,9 @@ These packages expose the following methods:
  populates a model with data from a json_object, which can be obtained from the
  load methods in python's `json` package
 
-## Custom Validators
+## Custom Validators in the NeXus Constructor
 
-This section describes the custom validators used in the NeXus constructor and their purpose.
+This section describes the custom validators used in the NeXus constructor and their purpose. Creating custom validators requires a combination of QML and Python which is discussed [here](https://github.com/ess-dmsc/nexus-constructor/wiki/Qt-for-Python-Guide#qvalidators). An overview of validators in general can be found [here](QML-Guide#basic-validators).
 
 ### UnitValidator
 
