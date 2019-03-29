@@ -11,5 +11,9 @@ This wiki consists of two main sections:
    - [JSON Formats](Developer-Notes#json-formats)
    - [Validators](Developer-Notes#validators)
 - [Qt Guide](https://github.com/ess-dmsc/nexus-constructor/wiki/Qt-Guide)
-
-
+   - [QObjects](Qt-Guide#qobjects)
+   - [Properties](Qt-Guide#properties)
+   - [Signals](Qt-Guide#signals)
+   - [Slots](Qt-Guide#slots)
+   - [Roles](Qt-Guide#roles)
+   - [Validators](Qt-Guide#validators)
