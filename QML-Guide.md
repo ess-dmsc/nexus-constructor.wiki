@@ -1,5 +1,39 @@
 The purpose of this guide is to explain how to program in "pure" QML that is independent of any interaction with C++/Python code. This entails a basic description of QML stuff such as Items, functions, layouts, etc.
 
+## QML sizing
+
+Each item in QML has two sets of sizing properties.
+
+- `width` and `height` are the actual on screen size of a component in pixels
+- `implicitWidth` and `implicitHeight` are the recommended minimum/default size
+a component should be in pixels
+ 
+For some components (`Pane` and `Frame`), implicit sizes are calculated
+automatically based on their padding values, and their assigned `contentWidth`
+and `contentHeight` parameters.
+ 
+Components with a set implicit size can be larger, for instance if they have
+been anchored to other components that are wider.
+```qml
+Rectangle {
+    id: rectangle1
+    width: 200
+}
+Rectangle {
+    implicitWidth: 100
+    anchors.left: rectangle1.left
+    anchors.right: rectangle1.right
+}
+```
+A key use of the distinction between the types of width is used in the editor
+windows. Each section has its own implicit minimum width. Their container is set
+to use the largest implicit width as its actual width, and each component is
+then anchored to the sides of the container so that they all appear the same
+width.
+
+Were just width properties to be used, a qml binding loop error would occur, as
+width would be in a circular dependency with the width of its parent item.
+
 ## QML Validators
 
 The input given to a `LabeledTextField` can be checked before it is accepted by using custom Python _Validators_. We define our Validator classes in `validators.py` and place their tests tested in `test_validators.py`  A Validator may return one of the following three inputs to inform QML if the input should be accepted:
