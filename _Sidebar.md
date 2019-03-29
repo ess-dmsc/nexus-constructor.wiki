@@ -1,3 +1,4 @@
+## [Technologies Used](Technologies-Used)
 ## [Developer Notes](Developer-Notes)
 - [Python + QML](Developer-Notes#python-and-qml)
 - [JSON Formats](Developer-Notes#json-formats)
