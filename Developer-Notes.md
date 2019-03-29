@@ -66,23 +66,13 @@ These packages expose the following methods:
 
 The [LabeledTextField](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/LabeledTextField.qml) consists of a `TextField` and a `Label` bundled into one item.
 
-Its fields can be accessed via the following aliases:
-
-```qml
-property alias labelText: label.text
-property alias editorText: field.text
-property alias editorWidth: field.width
-property alias validator: field.validator
-property alias readOnly: field.readOnly
-```
-
-Further aliases may be added as appropriate.
+Its fields can be accessed via aliases and further aliases may be added if necessary.
 
 Note: Setting `readOnly` to true is helpful in the case of things such as file selection where you only want the contents of the box to be changed by a `FileDialog` or something else in QML. Modifying the text can still be achieved programmatically in `readOnly` mode and is a safe bet for fields with "predictable" inputs.
 
 ### ActiveScrollBar
 
-The [ActiveScrollBar](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/ActiveScrollBar.qml) is simply an ordinary `ScrollBar` plus a QML trick that causes the ScrollBar to always be visible if the content of a `Flickable` are sufficinetly long, and always be invisible if the contents of a `Flickbable` aren't sufficiently long. 
+The [ActiveScrollBar](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/ActiveScrollBar.qml) is simply an ordinary `ScrollBar` plus a QML trick that causes the ScrollBar to always be visible if the contents of a `Flickable` are sufficiently long, and always be invisible if the contents of a `Flickbable` aren't sufficiently long. 
 
 By contrast, an ordinary `ScrollBar` with its `policy` set to `ScrollBar.AsNeeded` appears depending on whether the user's mouse is above the `Flickable`. This can result in a user being unaware that a list may be scrolled through unless they happen to move their mouse over it (something that can't be guaranteed). For this reason, `ActiveScrollBar` should be the preferred form of scroll bar that is used in the program.
 
