@@ -1,3 +1,5 @@
+The Developer Notes attempts to present a guide of the NeXus Constructor. This assumes you have some basic knowledge of how to create programs with Python + QML. If not, it might be best to examine the [QML](QML-guide) and [QML + Python](#qml-and-python-guide) sections of the Wiki first.
+
 ## Python and QML
 
 The data classes that internally model an instrument's geometry are found in the
