@@ -1,4 +1,4 @@
-The purpose of this guide is to explain how to program in "pure" QML that is independent of any interaction with C++/Python code. This entails a basic description of QML stuff such as Items, functions, layouts, etc.
+The purpose of this guide is to explain how to program in "pure" QML that is independent of any interaction with C++/Python code. This gives a basic guide to QML stuff such as Items, functions, layouts, etc.
 
 ## Sizing
 
