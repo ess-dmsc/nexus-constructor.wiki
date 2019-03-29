@@ -66,7 +66,7 @@ These packages expose the following methods:
 
 The [LabeledTextField](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/LabeledTextField.qml) consists of a `TextField` and a `Label` bundled into one item.
 
-Its fields can be accessed via aliases and further aliases may be added if necessary.
+Some of the fields in the `TextField` and `Label` can be accessed via aliases. Adding further aliases is quite simple.
 
 Note: Setting `readOnly` to true is helpful in the case of things such as file selection where you only want the contents of the box to be changed by a `FileDialog` or something else in QML. Modifying the text can still be achieved programmatically in `readOnly` mode and is a safe bet for fields with "predictable" inputs.
 
