@@ -18,3 +18,7 @@ This wiki consists of two main sections:
    - [Slots](Qt-Guide#slots)
    - [Roles](Qt-Guide#roles)
    - [Validators](Qt-Guide#validators)
+   - [Functions](Qt-Guide#functions)
+   - [Singletons](Qt-Guide#singletons)
+   - [Creating Custom Objects](Qt-Guide#creating-custom-objects)
+   - [Positioning](Qt-Guide#positioning)
