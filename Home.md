@@ -3,7 +3,7 @@ Welcome to the NeXus Constructor wiki!
 This wiki consists of two main sections:
 - **Developer Notes** - a resource that aims to compile and explain noteworthy features (or quirks) of the program so that developers know what they're working with. Consult this to get a general view of the program.
 - **QML Guide** - a guide/tips and tricks resource for "pure" QML. Consult this if you are trying to do something that is purely concerned with a view and has no interaction with Python.
-- **Qt for Python Guide** - a tutorial/tips and tricks resource for using QML with Python. Consult this if you are trying to make the view interact with Python.
+- **Qt for Python Guide** - a tutorial/tips and tricks resource for using QML with Python. Consult this if the problem you are dealing with requires the view to communicate with Python.
 
 ## Contents
 - [Developer Notes](Developer-Notes)
