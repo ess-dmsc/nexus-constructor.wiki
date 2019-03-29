@@ -1,5 +1,3 @@
-# UI Tests
-
 Due to difficulties combining the UI and testing libraries we use, the Nexus Constructor's
 interface isn't able to be easily tested programaticaly. The following are a description of the
 manual steps that should be taken, and the expected outcomes, to test the user interface.
