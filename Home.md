@@ -5,12 +5,13 @@ This wiki consists of two main sections:
 - **Qt Guide** - a tutorial/tips and tricks resource for QML.
 
 ## Contents
-- [Developer Notes](https://github.com/ess-dmsc/nexus-constructor/wiki/Developer-Notes)
+- [Developer Notes](Developer-Notes)
    - [Python + QML](Developer-Notes#python-and-qml)
    - [QML Sizing](Developer-Notes#QML-sizing)
    - [JSON Formats](Developer-Notes#json-formats)
-   - [Validators](Developer-Notes#validators)
-- [Qt Guide](https://github.com/ess-dmsc/nexus-constructor/wiki/Qt-Guide)
+   - [Custom Objects](Developer-Notes#custom-objects)
+   - [Custom Validators](Developer-Notes#custom-validators)
+- [Qt Guide](Qt-Guide)
    - [QObjects](Qt-Guide#qobjects)
    - [Properties](Qt-Guide#properties)
    - [Signals](Qt-Guide#signals)
