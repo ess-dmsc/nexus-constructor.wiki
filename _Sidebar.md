@@ -21,4 +21,7 @@
       - [ActiveScrollBar](Developer-Notes#activescrollbar)  
    - [Custom Validators](Developer-Notes#custom-validators-in-the-nexus-constructor)  
       - [Unit Validator](Developer-Notes#unitvalidator) 
+   - [Singletons](Developer-Notes#singletons)  
+      - [ValidUnits](Developer-Notes#validunits)  
+      - [GeometryFileSelected](Developer-Notes#geometryfileselected)  
 5. [**UI Tests**](ui-tests)
