@@ -2,7 +2,7 @@
 2. [**Developer Notes**](Developer-Notes)
    - [Python + QML](Developer-Notes#python-and-qml)
    - [JSON Formats](Developer-Notes#json-formats)
-   - [Custom Objects](Developer-Notes#custom-objects)
+   - [Custom Items](Developer-Notes#custom-items)
    - [Custom Validators](Developer-Notes#custom-validators)  
 3. [**QML Guide**](qml-guide)
    - [Sizing](QML-Guide#sizing)
