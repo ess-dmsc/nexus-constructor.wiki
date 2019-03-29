@@ -60,7 +60,7 @@ These packages expose the following methods:
  populates a model with data from a json_object, which can be obtained from the
  load methods in python's `json` package
 
-## Validator Overview
+## Custom Validators
 
 ### UnitValidator
 
