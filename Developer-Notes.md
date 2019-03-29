@@ -100,6 +100,20 @@ These packages expose the following methods:
  populates a model with data from a json_object, which can be obtained from the
  load methods in python's `json` package
 
+### Validator Overview
+
+#### UnitValidator
+
+The `UnitValidator` uses the `pint` library to check if a text input matches a valid unit of length. It will return `QValidator.Intermediate` and emit the `ValidationFailed` signal if:
+- the input could not be converted to a known unit
+- the input is a unit of time/volume/area/etc
+- the input has no units and simply consists of a number
+- the input has a magnitude other than 1 (e.g. "40 cm")
+
+Some of these inputs are required because `pint` is flexible about what it regards as an acceptable physical quantity object. If given an empty string, `pint` will convert this to `1 dimensionless` instead of throwing an Exception. This behaviour can then cause problems if a `dimensionless` object is allowed to propagate further into the program and be passed to functions that assume it is a length. In light of this, some care may be required when using `pint` for checking lengths as you might assume it will reject inputs that it is actually able to accept. 
+
+If the input passes all of the above checks then the `UnitValidator` will return `QValidator.Acceptable` and emit the `ValidationSuccess` signal.
+
 ## Adding Geometries
 
 ### Unit Conversion
