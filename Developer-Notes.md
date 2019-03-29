@@ -75,9 +75,16 @@ property alias editorWidth: field.width
 property alias validator: field.validator
 property alias readOnly: field.readOnly
 ```
-Note: Setting `readOnly` to true is helpful in the case of things such as file selection where you only want the contents of the box to be changed by a `FileDialog` or something else in QML. Modifying the text can still be achieved programmatically in `readOnly` mode.
+
+Further aliases may be added as appropriate.
+
+Note: Setting `readOnly` to true is helpful in the case of things such as file selection where you only want the contents of the box to be changed by a `FileDialog` or something else in QML. Modifying the text can still be achieved programmatically in `readOnly` mode and is a safe bet for fields with "predictable" inputs.
 
 ### ActiveScrollBar
+
+The [ActiveScrollBar](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/ActiveScrollBar.qml) is simply an ordinary `ScrollBar` plus a QML trick that causes the ScrollBar to always be visible if the content of a `Flickable` are sufficinetly long, and always be invisible if the contents of a `Flickbable` aren't sufficiently long. 
+
+By contrast, an ordinary `ScrollBar` with its `policy` set to `ScrollBar.AsNeeded` appears depending on whether the user's mouse is above the `Flickable`. This can result in a user being unaware that a list may be scrolled through unless they happen to move their mouse over it (something that can't be guaranteed). For this reason, `ActiveScrollBar` should be the preferred form of scroll bar that is used in the program.
 
 ## Custom Validators in the NeXus Constructor
 
