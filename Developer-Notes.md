@@ -1,9 +1,3 @@
-The Nexus Constructor uses a Qt-QML UI through the 'Qt for Python' (aka
-'PySide2') bindings. While not as widely used as the PyQt5 library, it is an
-official set of bindings produced by Qt, and most existing examples in PyQt5,
-can be adapted with fairly little effort. Most methods are also named similarly
-enough that c++ examples can be extremely useful too.
-
 ## Python and QML
 
 The data classes that internally model an instrument's geometry are found in the
