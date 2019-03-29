@@ -62,7 +62,7 @@ These packages expose the following methods:
 
 ## Custom Validators in the NeXus Constructor
 
-This section describes the custom validators used in the NeXus constructor and their purpose. Creating custom validators requires a combination of QML and Python which is discussed [here](https://github.com/ess-dmsc/nexus-constructor/wiki/Qt-for-Python-Guide#qvalidators). An overview of validators in general can be found [here](QML-Guide#basic-validators).
+This section describes the custom validators used in the NeXus constructor and their purpose. Creating custom validators requires a combination of QML and Python which is discussed [here](https://github.com/ess-dmsc/nexus-constructor/wiki/Qt-for-Python-Guide#qvalidators). An overview of QML validators in general can be found [here](QML-Guide#basic-validators).
 
 ### UnitValidator
 
