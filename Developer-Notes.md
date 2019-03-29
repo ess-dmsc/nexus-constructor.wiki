@@ -64,6 +64,8 @@ These packages expose the following methods:
 
 ### LabeledTextField
 
+The [LabeledTextField](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/LabeledTextField.qml) consists of a `TextField` and a `Label` bundled into one item.
+
 ### ActiveScrollBar
 
 ## Custom Validators in the NeXus Constructor
