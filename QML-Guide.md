@@ -42,7 +42,7 @@ width would be in a circular dependency with the width of its parent item.
 
 ## Custom Items
 
-## QML Validators
+## Basic Validators
 
 The input given to a `LabeledTextField` can be checked before it is accepted by using custom Python _Validators_. We define our Validator classes in `validators.py` and place their tests tested in `test_validators.py`  A Validator may return one of the following three inputs to inform QML if the input should be accepted:
 - `Acceptable`
