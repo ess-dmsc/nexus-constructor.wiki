@@ -94,6 +94,8 @@ If the input passes all of the above checks then the `UnitValidator` will return
 
 ## Singletons
 
+This section describes the Singletons that are used in the program. Information on how to create your own Singletons can be found [here](QML-Guide#singletons).
+
 ### ValidUnits
 
 The ValidUnits singleton in ValidUnits.qml contains variables that are used by QML when carrying out unit validation. These consist of
