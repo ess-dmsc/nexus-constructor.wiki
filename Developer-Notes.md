@@ -114,6 +114,4 @@ In the above example, the text is either blank or contains a warning message dep
 
 ### GeometryFileSelected (this hasn't been merged yet)
 
-The [GeometryFileSelected](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/ValidUnits.qml)
-
-Set to False when the Mesh option is selected when adding a geometry. Is set to True after a file is selected with the FileDialog. If a user attempts to "Add" a mesh without selecting a file then this is used to display a warning message.
+The [GeometryFileSelected](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/GeometryFileSelected.qml) singleton contains a single boolean that defaults to false and is set to true if a user creates a mesh geometry and selects a file using a `FileDialog`. If a user attempts to ass a mesh without selecting a file then this is used to display a warning message.
