@@ -102,6 +102,14 @@ The ValidUnits singleton in ValidUnits.qml contains variables that are used by Q
 - `showCylinderUnitMessage` - Defaults to False. Set to True if unit validation fails.
 - `invalidUnitsText` - Read-only string that contains the text displayed when unit validation fails.
 
+These can then be used together through the following code:
+
+```qml
+ text: ValidUnits.showCylinderUnitMessage ? ValidUnits.invalidUnitsText : ""
+```
+
+In the above example, the text is either blank or contains a warning message depending on the state of `showCylinderUnitMessage`.
+
 ### GeometryFileSelected (this hasn't been merged yet)
 
 Set to False when the Mesh option is selected when adding a geometry. Is set to True after a file is selected with the FileDialog. If a user attempts to "Add" a mesh without selecting a file then this is used to display a warning message.
