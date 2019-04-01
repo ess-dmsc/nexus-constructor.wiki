@@ -98,7 +98,7 @@ This section describes the Singletons that are used in the program. Information 
 
 ### ValidUnits
 
-The ValidUnits singleton in ValidUnits.qml contains variables that are used by QML when carrying out unit validation. These consist of
+The [ValidUnits](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/ValidUnits.qml) singleton contains variables that are used by QML when carrying out unit validation. These consist of
 - `validMeshUnits` - Defaults to False. Set to true if a user opens a mesh file and provides a valid unit of length.
 - `validCylinderUnits` - Defaults to False. Set to true if a user attempts to create a cylinder and provides a valid unit of length.
 - `showCylinderUnitMessage` - Defaults to False. Set to True if unit validation fails.
@@ -113,5 +113,7 @@ These can then be used together through the following code:
 In the above example, the text is either blank or contains a warning message depending on the state of `showCylinderUnitMessage`.
 
 ### GeometryFileSelected (this hasn't been merged yet)
+
+The [GeometryFileSelected](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/ValidUnits.qml)
 
 Set to False when the Mesh option is selected when adding a geometry. Is set to True after a file is selected with the FileDialog. If a user attempts to "Add" a mesh without selecting a file then this is used to display a warning message.
