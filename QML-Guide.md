@@ -45,7 +45,7 @@ Stuff about functions goes here.
 
 ## Singletons
 
-Singletons can be used to create global variables.
+Singletons can be used to create variables that can be shared across multiple QML files. 
 
 ## Custom Items
 
