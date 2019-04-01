@@ -40,9 +40,9 @@ width would be in a circular dependency with the width of its parent item.
 ### Layouts
 
 In QML it is possible to use a number of different Layouts to position items. These Layouts are:
-- GridLayout
-- ColumnLayout
-- RowLayout
+- `GridLayout`
+- `ColumnLayout`
+- `RowLayout`
 
 As Layouts are also QML Items, it is possible to place Layouts within Layouts.
 
