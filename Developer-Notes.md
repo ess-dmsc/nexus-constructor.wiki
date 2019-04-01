@@ -97,10 +97,10 @@ If the input passes all of the above checks then the `UnitValidator` will return
 ### ValidUnits
 
 The ValidUnits singleton in ValidUnits.qml contains variables that are used by QML when carrying out unit validation. These consist of
-* 'validMeshUnits` - Defaults to False. Set to true if a user opens a mesh file and provides a valid unit of length.
-* `validCylinderUnits` - Defaults to False. Set to true if a user attempts to create a cylinder and provides a valid unit of length.
-* `showCylinderUnitMessage` - Defaults to False. Set to True if unit validation fails.
-* `invalidUnitsText` - Read-only string that contains the text displayed when unit validation fails.
+- `validMeshUnits` - Defaults to False. Set to true if a user opens a mesh file and provides a valid unit of length.
+- `validCylinderUnits` - Defaults to False. Set to true if a user attempts to create a cylinder and provides a valid unit of length.
+- `showCylinderUnitMessage` - Defaults to False. Set to True if unit validation fails.
+- `invalidUnitsText` - Read-only string that contains the text displayed when unit validation fails.
 
 ### GeometryFileSelected (this hasn't been merged yet)
 
