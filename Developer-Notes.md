@@ -96,19 +96,11 @@ If the input passes all of the above checks then the `UnitValidator` will return
 
 ### ValidUnits
 
-The ValidUnits singleton contains variables that are used by QML when carrying out unit validation. These consist of two booleans (one for mesh files and one for cylinders) that store the result of the `validate` method in `UnitValidator`. This then determines if a warning message is displayed and if the user is able to continue loading/creating the geometry. The warning message is also stored as a read-only string in the singleton.
-
-```qml
-pragma Singleton
-import QtQuick 2.0
-QtObject {
-    // Booleans to indicate that the units provided for loading a geometry or creating a cylinder were valid
-    property bool validMeshUnits: false
-    property bool validCylinderUnits: false
-    property bool showCylinderUnitMessage: false
-    readonly property string invalidUnitsText: "Units not recognised. Please enter a different type."
-}
-```
+The ValidUnits singleton in ValidUnits.qml contains variables that are used by QML when carrying out unit validation. These consist of
+* 'validMeshUnits` - Defaults to False. Set to true if a user opens a mesh file and provides a valid unit of length.
+* `validCylinderUnits` - Defaults to False. Set to true if a user attempts to create a cylinder and provides a valid unit of length.
+* `showCylinderUnitMessage` - Defaults to False. Set to True if unit validation fails.
+* `invalidUnitsText` - Read-only string that contains the text displayed when unit validation fails.
 
 ### GeometryFileSelected (this hasn't been merged yet)
 
