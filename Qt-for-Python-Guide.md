@@ -1,5 +1,8 @@
 This page contains definitions and examples of how to use several features in Qt for Python. Data can be passed around by Python and QML by using Properties, Signals, Slots and Roles. 
 
+Useful links:
+- [Qt for python signals and slots](https://wiki.qt.io/Qt_for_Python_Signals_and_Slots)
+
 ## QObjects
 
 A QObject is the base class of everything in Qt, including abstract types like `QAbstractList`. You can inherit from QObject and use your own class directly in QML by registering a type on startup and using it in the QML like so: 
