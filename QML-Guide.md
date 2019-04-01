@@ -45,7 +45,26 @@ Stuff about functions goes here.
 
 ## Singletons
 
-Singletons can be used to create variables that can be shared across multiple QML files. 
+Singletons can be used to create variables that can be shared across multiple QML files. This is useful when some result that is known in one file also needs to be accessed by another file. To create a Singleton we can simply create a new QML file in the */resources/Qtmodels/* directory and add the following:
+
+```qml
+pragma Singleton
+import QtQuick 2.0
+QtObject {
+    property bool someBool: false
+}
+```
+
+This is a basic Singleton with a single boolean called `someBool`. To make sure it can be accessed by other files we have to add its name to the */resources/Qtmodels/qmldir* file. After adding your new Singleton, the qmldir file might then look like this:
+
+```qml
+# qmldir
+singleton ValidUnits ValidUnits.qml
+singleton GeometryFileSelected GeometryFileSelected.qml
+singleton MyNewSingleton MyNewSingleton.qml
+```
+
+Registering a Singleton involves using a statement in the form of `singleton [Singleton handle] [Singleton filename]`. Now we can access or change `someBool` from our other QML files by using `MyNewSingleton.someBool`. A change made in one file will also be recognised by other files and a Singleton can contain multiple properties of multiple types.
 
 ## Custom Items
 
