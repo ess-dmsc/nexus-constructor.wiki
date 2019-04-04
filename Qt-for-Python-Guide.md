@@ -243,7 +243,9 @@ SomeObject {
 
 ### Roles
 
-TODO.
+[useful link on roles](https://www.qtcentre.org/threads/68063-Understanding-Roles?p=298376#post298376)
+
+Roles are essentially a generic way to pass values through QT. We should try and avoid using them for anything model related unless it's text because they are not designed to pass objects around such as HDF groups. 
 
 ## QValidators
 
