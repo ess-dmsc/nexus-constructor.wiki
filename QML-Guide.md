@@ -39,12 +39,17 @@ width would be in a circular dependency with the width of its parent item.
 ### Anchors
 ### Layouts
 
-In QML it is possible to use a number of different Layouts to position items. These Layouts are:
+Layouts can be used as an alternative to anchors for positioning items. The Layouts that can be used in QML are:
 - `GridLayout`
 - `ColumnLayout`
 - `RowLayout`
 
-As Layouts are also QML Items, it is possible to place Layouts within Layouts.
+As Layouts are also QML Items, it is possible to place Layouts within Layouts. A "semi-GridLayout" can then be made by placing ColumnLayouts within RowLayouts and vice versa. This may he helpful when a ColumnLayout must contain multiple Items stacked on top of one another, but one of those Items also has multiple columns. In the case where the number of rows/columns is mostly consistent in the Layout then it is best to use a GridLayout instead.
+
+TODO: Describe fillWidth/fillHeight
+TODO: Describe trick for creating "Spacer" items.
+TODO: Describe how to make items take up multiple cells in a GridLayout.
+
 
 ## Functions
 
