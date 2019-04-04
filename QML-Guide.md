@@ -73,6 +73,10 @@ singleton MyNewSingleton MyNewSingleton.qml
 
 Registering a Singleton involves using a statement in the form of `singleton [Singleton handle] [Singleton filename]`. Now we can access or change `someBool` from our other QML files by using `MyNewSingleton.someBool`. A change made in one file will also be recognised by other files and a Singleton can contain multiple properties of multiple types.
 
+## States
+
+QML States are...
+
 ## Custom Items
 
 Creating custom items can be done by...
