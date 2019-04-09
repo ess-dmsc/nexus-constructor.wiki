@@ -39,7 +39,7 @@ width would be in a circular dependency with the width of its parent item.
 ### Anchors
 ### Layouts
 
-Layouts can be used as an alternative to anchors for positioning items. The Layouts that can be used in QML are:
+Layouts can be used as an alternative to anchors for positioning items. The QML Layouts that allow all of its contents to be visible at the same time are:
 - `GridLayout`
 - `ColumnLayout`
 - `RowLayout`
@@ -57,13 +57,40 @@ Pane {
 }
 ```
 
-To make a Layout fill the space of the Item that contains, we use `anchors.fill: parent`. 
+To make a Layout fill the space of its parent Item, we use `anchors.fill: parent`. 
 
-Items can then be placed within a Layout without having to specify anchors. There is the option of populating Layouts in different orders by...
+Items can then be placed within a Layout without having to specify anchors because the order is determined automatically. There is an option to change the default order using the `layoutDirection` property.
 
-TODO: Describe fillWidth/fillHeight  
-TODO: Describe trick for creating "Spacer" items.  
-TODO: Describe how to make items take up multiple cells in a GridLayout.  
+The `Layout.fillWidth` and `Layout.fillHeight` properties can be set in the Items contained in a Layout. 
+When these properties are set to False the Item will have a fixed size set to the preferred Width/Height of the Layout. If these properties are set to True then the Item will become as wide/tall as possible. 
+
+To create "spacers" we can create an empty Item and set its `fillHeight` or `fillWidth` properties to True. If the other Items in the Layout have fixed sizes then the end result will be a spacer Item taking up all the remaining space. An example of this is shown below
+
+```qml
+ApplicationWindow {
+    visible: true
+    ColumnLayout {
+        anchors.fill: parent
+        Button {
+            Layout.fillWidth: true
+            text: "TopButton"
+        }
+        Item {
+            // spacer item
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+        }
+        Button {
+            Layout.fillWidth: true
+            text: "BottomButton"
+        }
+    }
+}
+```
+
+In the above example, two buttons are pushed to the ends of the `ColumnLayout` by a central spacer Item.
+ 
+The `GridLayout` places Items in a grid with a set number of rows/columns. By default, the `GridLayout` will arrange Items in a left-to-right, top-to-bottom order. Alternatively, you can decide where an Item will be placed in the grid by setting the `Layout.row` and `Layout.column` properties. Having an Item occupy multiple cells can be achieved by changing the `Layout.rowSpan` and `Layout.columnSpan` properties to a number greater than one.
 
 ## Functions
 
