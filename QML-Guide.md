@@ -61,6 +61,10 @@ To make a Layout fill the space of its parent Item, we use `anchors.fill: parent
 
 Items can then be placed within a Layout without having to specify anchors because the order is determined automatically. There is an option to change the default order using the `layoutDirection` property.
 
+A key advantage Layouts have over anchors is that it allows you to set the height/width of parent Item simply by using the height/width of its layout. In contrast, anchors may require summing the widths/heights of the individual Items in order to set the size of the window that contains these Items. Such code can become difficult to maintain and read when a window or a part of a window contains many different elements.
+
+** may an example illustrating this should go here **
+
 The `Layout.fillWidth` and `Layout.fillHeight` properties can be set in the Items contained in a Layout. 
 When these properties are set to False the Item will have a fixed size set to the preferred Width/Height of the Layout. If these properties are set to True then the Item will become as wide/tall as possible. 
 
