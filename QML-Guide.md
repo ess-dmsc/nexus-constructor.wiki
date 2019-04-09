@@ -64,6 +64,8 @@ Items can then be placed within a Layout without having to specify anchors becau
 The `Layout.fillWidth` and `Layout.fillHeight` properties can be set in the Items contained in a Layout. 
 When these properties are set to False the Item will have a fixed size set to the preferred Width/Height of the Layout. If these properties are set to True then the Item will become as wide/tall as possible. 
 
+#### Spacer Items in a Row/Column Layout
+
 To create "spacers" we can create an empty Item and set its `fillHeight` or `fillWidth` properties to True. If the other Items in the Layout have fixed sizes then the end result will be a spacer Item taking up all the remaining space. An example of this is shown below
 
 ```qml
@@ -89,7 +91,9 @@ ApplicationWindow {
 ```
 
 In the above example, two buttons are pushed to the ends of the `ColumnLayout` by a central spacer Item.
- 
+
+#### GridLayout
+
 The `GridLayout` places Items in a grid with a set number of rows/columns. By default, the `GridLayout` will arrange Items in a left-to-right, top-to-bottom order. Alternatively, you can decide where an Item will be placed in the grid by setting the `Layout.row` and `Layout.column` properties. Having an Item occupy multiple cells can be achieved by changing the `Layout.rowSpan` and `Layout.columnSpan` properties to a number greater than one.
 
 ## Functions
