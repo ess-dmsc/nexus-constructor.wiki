@@ -112,6 +112,8 @@ These can then be used together through the following code:
 
 In the above example, the text is either blank or contains a warning message depending on the state of `showCylinderUnitMessage`.
 
-### GeometryFileSelected (this hasn't been merged yet)
+### GeometryFileSelected
 
 The [GeometryFileSelected](https://github.com/ess-dmsc/nexus-constructor/blob/master/resources/Qtmodels/GeometryFileSelected.qml) singleton contains a single boolean that defaults to false and is set to true if a user creates a mesh geometry and selects a file using a `FileDialog`. If a user attempts to ass a mesh without selecting a file then this is used to display a warning message.
+
+The [GeometryFileValidator](https://github.com/ess-dmsc/nexus-constructor/blob/master/nexus_constructor/geometry_file_validator.py) performs the checks in Python that inform QML if a geometry file is valid. Unlike the QML Validators, `GeometryFileValidator` **doesn't** inherit from `QValidator`, **can't** be used with a QML `TextField`, and **doesn't** emit signals. It just happens to have "Validator" in the name and happens to aid QML in checking for acceptable input, but in a different way. These things should not be confused.
