@@ -102,7 +102,24 @@ The `GridLayout` places Items in a grid with a set number of rows/columns. By de
 
 ## Functions
 
-Stuff about functions goes here.
+QML supports javascript functions to be declared and used. these can be called on activation or on signals like so: 
+
+```qml
+ComboBox {
+  id: typePicker
+  model: componentTypeModel
+  textRole: "name"
+  onActivated: updateBackend()
+  Component.onCompleted: updateBackend()
+
+  function updateBackend() {
+    setupPane.selectedType = componentTypeModel.get(typePicker.currentIndex)
+    pixelPane.checkFirstEnabled()
+  }
+}
+```
+
+
 
 ## Singletons
 
