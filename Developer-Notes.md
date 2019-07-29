@@ -1,8 +1,45 @@
-The Developer Notes attempts to present a guide of the NeXus Constructor. This assumes you have some basic knowledge of how to create programs with Python + QML. If not, it might be best to examine the [QML](QML-guide) and [Qt for Python](#qt-for-python-guide) sections of the Wiki first.
+## Running unit tests
 
-## [Qt Source explorer (link)](https://code.woboq.org/qt5/)
+Unit tests are written to use [pytest](https://docs.pytest.org/en/latest/).
+Once the dependencies have been installed, they can be run from a terminal in
+the project's root directory by running the command `pytest`.
+
+Test coverage can be checked by running the following from the root of the repository:
+```
+pytest --cov=nexus_constructor
+```
+
+## Linter
+
+flake8 is used to check [pep8](https://www.python.org/dev/peps/pep-0008/?) 
+compliance. It is installed via pip and can be run as `flake8` in the project's 
+root directory. 
+
+## Testing the UI
+
+A script for testing the UI's functionality can be found at [tests/UITests.md](tests/UITests.md)
+
+## Building a distributable version
+
+A distributable version of the app, with the required python interpreter and
+libraries included can be built using [cx_Freeze](https://cx-freeze.readthedocs.io).
+It is included in the project's requirements file, and these must be installed
+in order to build the distributable. A build can be run with the following
+command in the projects root directory:
+```
+python setup.py build_exe
+```
+This will create the executable and copy it's required files to the `build`
+subdirectory
+
+cx_Freeze is capable of building distributable versions for Windows, OS X, and
+Linux, but can only do so from a machine running that operating system.
 
 ## Python and QML
+
+The Developer Notes attempts to present a guide of the NeXus Constructor. This assumes you have some basic knowledge of how to create programs with Python + QML. If not, it might be best to examine the [QML](QML-guide) and [Qt for Python](#qt-for-python-guide) sections of the Wiki first.
+
+### [Qt Source explorer (link)](https://code.woboq.org/qt5/)
 
 The data classes that internally model an instrument's geometry are found in the
 `nexus_constructor.data_model` module. The data that these classes contain is
