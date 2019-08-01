@@ -32,8 +32,27 @@ python setup.py build_exe
 This will create the executable and copy it's required files to the `build`
 subdirectory
 
-cx_Freeze is capable of building distributable versions for Windows, OS X, and
+`cx_Freeze` is capable of building distributable versions for Windows, OS X, and
 Linux, but can only do so from a machine running that operating system.
+
+## PySide2 and Qt Widgets
+
+We have switched over from using QML to widgets as it is much easier to use in pyside2. some of the bindings are not very convenient for QML and it also behaves strangely with stuff like the 3d view, where it was causing several errors which were not easily traceable about openGL. 
+
+The approach we are taking with qt widgets is using UI files, then converting them to python, and then using them in the main code with the models. 
+
+### pyside2-uic
+
+pyside2-uic is a tool that converts UI files to pyside2 equivalents. before pushing changes you should make sure the two files are up-to-date. 
+
+To use pyside2-uic, invoke as follows: 
+
+`pyside2-uic <input-file.ui> -o <python-file.py>`
+
+Known Errors: 
+`QWebEngineView` does not import correctly - [Pyside-1020](https://bugreports.qt.io/browse/PYSIDE-1020) has been completed, we are just waiting on the next release it will be in. 
+
+
 
 ## Python and QML
 
