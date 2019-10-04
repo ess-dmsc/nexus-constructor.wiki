@@ -17,4 +17,8 @@ https://doc.qt.io/qt-5/qt3dcore-qtransform.html
         self.sample_cube_transform.setTranslation(QVector3D(0.2, 0, 0))
         self.cube_entity.addComponent(self.sample_cube_transform)
 ```
-
+Requires the following imports:
+```python
+from PySide2.Qt3DCore import Qt3DCore
+from PySide2.QtGui import QVector3D, QQuaternion
+```
