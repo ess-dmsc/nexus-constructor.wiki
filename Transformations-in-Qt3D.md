@@ -17,4 +17,4 @@ https://doc.qt.io/qt-5/qt3dcore-qtransform.html
         self.sample_cube_transform.setTranslation(QVector3D(0.2, 0, 0))
         self.cube_entity.addComponent(self.sample_cube_transform)
 ```
-and the result that the cube is rotated and moved from the origin:
+
