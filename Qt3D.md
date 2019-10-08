@@ -24,3 +24,7 @@ Requires the following imports:
 from PySide2.Qt3DCore import Qt3DCore
 from PySide2.QtGui import QVector3D, QQuaternion
 ```
+
+## Instanced rendering
+Creating a QEntity with it's own mesh and position for each pixel does not seem to scale well about ~10,000 pixels.
+[Instanced rendering](https://en.wikipedia.org/wiki/Geometry_instancing) may solve this issue, but the only example we have for this in Qt3D uses QML and it isn't clear how/if this maps to non-QML and python: https://github.com/GarageGames/Qt/tree/master/qt-5/qt3d/examples/qt3d/bigscene-instanced-qml
