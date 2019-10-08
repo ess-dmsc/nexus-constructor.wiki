@@ -6,7 +6,7 @@
       - [Slots](Qt-for-Python-Guide#slots)
       - [Roles](Qt-for-Python-Guidee#roles)
    - [Custom Validators](Qt-for-Python-Guide#custom-validators)
-   - [Transformations in Qt3D](Transformations-in-Qt3D)
+   - [Qt3D](Qt3D)
 * [**Qt Designer Guide**](Qt-Designer-Guide)
    - [Using Custom Widgets](Qt-Designer-Guide#using-custom-widgets)
 * [**Developer Notes**](Developer-Notes)
