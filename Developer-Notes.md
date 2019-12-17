@@ -17,6 +17,8 @@ root directory.
 
 ## Testing the UI
 
+UI tests are being run through the [pytest-qt](https://pypi.org/project/pytest-qt/) framework. This does have its limitations but has caught out several errors that were only going to be found in production otherwise. 
+
 A script for testing the UI's functionality can be found at [tests/UITests.md](tests/UITests.md)
 
 ## Building a distributable version
