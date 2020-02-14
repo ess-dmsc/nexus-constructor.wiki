@@ -10,3 +10,9 @@ This wiki consists of three main sections:
 - **QML Guide** - a guide/tips and tricks resource for "pure" QML. Consult this if you are trying to do something that is purely concerned with the views and has no interaction with Python.
 - **Qt for Python Guide** - a tutorial/tips and tricks resource for using QML with Python. Consult this if the issue you are addressing with involves (or might be benefited by) the views communicating with Python.
 
+### NeXus definitions update
+The NeXus definitions are included as a git subtree.
+They can be updated by running the following command:
+```
+git subtree pull --prefix definitions git@github.com:nexusformat/definitions.git master --squash
+```
