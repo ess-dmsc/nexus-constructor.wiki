@@ -8,7 +8,7 @@
    - [Custom Validators](Qt-for-Python-Guide#custom-validators)
    - [Qt3D](Qt3D)
 * [**Developer Notes**](Developer-Notes)
-   - [JSON Formats](Developer-Notes#json-formats)
+   - [JSON Formats](Developer-Notes#json-format)
    - [Custom Items](Developer-Notes#custom-items-in-the-nexus-constructor)
       - [LabeledTextField](Developer-Notes#labeledtextfield)  
       - [ActiveScrollBar](Developer-Notes#activescrollbar)  
