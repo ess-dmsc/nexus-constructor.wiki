@@ -1,7 +1,7 @@
 * Python 3.6+
 * QT for Python with QML
 * Pytest
-* Manual UI testing - currently
-* CX_freeze for executables (in progress)
+* pytest-qt for UI testing
+* Pyinstaller for freezing the executables
 * Black, flake8
 
