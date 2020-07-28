@@ -8,7 +8,6 @@
    - [Custom Validators](Qt-for-Python-Guide#custom-validators)
    - [Qt3D](Qt3D)
 * [**Developer Notes**](Developer-Notes)
-   - [Python + QML](Developer-Notes#python-and-qml)
    - [JSON Formats](Developer-Notes#json-formats)
    - [Custom Items](Developer-Notes#custom-items-in-the-nexus-constructor)
       - [LabeledTextField](Developer-Notes#labeledtextfield)  
