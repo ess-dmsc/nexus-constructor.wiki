@@ -7,8 +7,6 @@
       - [Roles](Qt-for-Python-Guidee#roles)
    - [Custom Validators](Qt-for-Python-Guide#custom-validators)
    - [Qt3D](Qt3D)
-* [**Qt Designer Guide**](Qt-Designer-Guide)
-   - [Using Custom Widgets](Qt-Designer-Guide#using-custom-widgets)
 * [**Developer Notes**](Developer-Notes)
    - [Python + QML](Developer-Notes#python-and-qml)
    - [JSON Formats](Developer-Notes#json-formats)
