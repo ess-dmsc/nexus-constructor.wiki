@@ -5,9 +5,8 @@ It contains a 3D view of space in which components will be displayed according t
 
 The program uses the Qt Widgets approach through the 'Qt for Python' (aka 'PySide2') bindings. It is an official set of bindings produced by Qt. Unfortunately documentation for it isn't easy to come by so we hope this wiki can help.
 
-This wiki consists of three main sections:
+This wiki consists of two main sections:
 - **Developer Notes** - a resource that aims to compile and explain noteworthy features (or quirks) of the program so that developers know what they're working with. Consult this to get a general view of the program. Contains some QML, some Python, some QML + Python, and some things that are unrelated to both QML and Python.
-- **QML Guide** - a guide/tips and tricks resource for "pure" QML. Consult this if you are trying to do something that is purely concerned with the views and has no interaction with Python.
 - **Qt for Python Guide** - a tutorial/tips and tricks resource for using QML with Python. Consult this if the issue you are addressing with involves (or might be benefited by) the views communicating with Python.
 
 ### NeXus definitions update
