@@ -36,17 +36,17 @@ A script for manually testing the UI's functionality can be found at [tests/UITe
 ## Building a distributable version
 
 A distributable version of the app, with the required python interpreter and
-libraries included can be built using [cx_Freeze](https://cx-freeze.readthedocs.io).
-It is included in the project's requirements file, and these must be installed
+libraries included can be built using [pyinstaller](https://www.pyinstaller.org/).
+It is included in the project's developer requirements file, and these must be installed
 in order to build the distributable. A build can be run with the following
 command in the projects root directory:
 ```
-python setup.py build_exe
+pyinstaller --windowed --noconfirm nexus-constructor.spec
 ```
 This will create the executable and copy it's required files to the `build`
 subdirectory
 
-`cx_Freeze` is capable of building distributable versions for Windows, OS X, and
+`pyinstaller` is capable of building distributable versions for Windows, OS X, and
 Linux, but can only do so from a machine running that operating system.
 
 ## PySide2 and Qt Widgets
@@ -81,7 +81,7 @@ These packages expose the following methods:
 
 ## Custom Validators in the NeXus Constructor
 
-This section describes the custom validators used in the NeXus constructor and their purpose. Creating custom validators requires a combination of QML and Python which is discussed [here](https://github.com/ess-dmsc/nexus-constructor/wiki/Qt-for-Python-Guide#qvalidators). An overview of QML validators in general can be found [here](QML-Guide#basic-validators).
+This section describes the custom validators used in the NeXus constructor and their purpose.
 
 ### UnitValidator
 
@@ -94,41 +94,3 @@ The `UnitValidator` uses the `pint` library to check if a text input matches a v
 Some of these inputs are required because `pint` is flexible about what it regards as an acceptable physical quantity object. If given an empty string, `pint` will convert this to `1 dimensionless` instead of throwing an Exception. This behaviour can then cause problems if a `dimensionless` object is allowed to propagate further into the program and be passed to functions that assume it is a length. In light of this, some care may be required when using `pint` for checking lengths as you might assume it will reject inputs that it is actually able to accept. 
 
 If the input passes all of the above checks then the `UnitValidator` will return `QValidator.Acceptable` and emit the `ValidationSuccess` signal.
-
-
-## Python and QML
-
-**Note: this is now outdated as we are using Qt Widgets, but we are keeping it here in case someone else finds it useful.**
-
-The Developer Notes attempts to present a guide of the NeXus Constructor. This assumes you have some basic knowledge of how to create programs with Python + QML. If not, it might be best to examine the [QML](QML-guide) and [Qt for Python](#qt-for-python-guide) sections of the Wiki first.
-
-### [Qt Source explorer (link)](https://code.woboq.org/qt5/)
-
-The data classes that internally model an instrument's geometry are found in the
-`nexus_constructor.data_model` module. The data that these classes contain is
-then exposed to the QML interface through a series of model classes defined in
-`nexus_constructor.qml_models`. These models create a set of named
-properties, or Roles, that can be read and edited through the QML UI.
-
-For these custom models to be accessible in QML, they need to be registered to a
-module. This is done in `nexus_constructor/application.py` alongside the
-class that loads the QML files.
-
-To use a custom model and its properties, import its qml module, create an
-instance, and use it as the model for a ListView component.
-```qml
-...
-import MyModels 1.0
-
-ListView {
-    width: 100; height: 200
-
-    model: InstrumentModel {}
-    delegate: Text {
-        text: name
-    }
-}
-```
-
-Methods in custom QML/python classes can be made callable using
-[slot and signal annotations](https://wiki.qt.io/Qt_for_Python_Signals_and_Slots)
