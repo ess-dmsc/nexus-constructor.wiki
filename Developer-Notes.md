@@ -57,27 +57,11 @@ The approach we are taking with qt widgets is using UI files, then converting th
 
 ## JSON format
 
-The NeXus Constructor supports two different json formats, each with a
-different purpose.
-
-Nexus FileWriter json stores an instrument's data in the format required by
-[ESS-DMSC's Nexus Filewriter](https://github.com/ess-dmsc/kafka-to-nexus/)
+NeXus File-writer JSON stores an instrument's data in the format required by
+[ESS-DMSC's Nexus File-writer](https://github.com/ess-dmsc/kafka-to-nexus/)
 to produce a standard compliant [nexus file](https://www.nexusformat.org/).
-As a result, certain transformations are made to the data before it goes into
-this format which cannot be reversed, making saving and reloading into the
-nexus constructor from this format slightly lossy. This is mostly due to
-floating point calculation inaccuracies, but also includes explicitly stating
-the dependent transform in a parent if the model was implicitly using the last
-one before exporting.
 
-Each format has a package that contains methods for writing and parsing json.
-These packages expose the following methods:
-
- - `generate_json(model: InstrumentModel)`
- produces a json string from the given model
- - `load_json_object_into_instrument_model(json_object: dict, model: InstrumentModel)`
- populates a model with data from a json_object, which can be obtained from the
- load methods in python's `json` package
+See the nexus_constructor/json directory for implementation of saving to and loading from this format.
 
 ## Custom Validators in the NeXus Constructor
 
