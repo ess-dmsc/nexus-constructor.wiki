@@ -49,12 +49,6 @@ subdirectory
 `pyinstaller` is capable of building distributable versions for Windows, OS X, and
 Linux, but can only do so from a machine running that operating system.
 
-## PySide2 and Qt Widgets
-
-We have switched over from using QML to widgets as it is much easier to use in pyside2. some of the bindings are not very convenient for QML and it also behaves strangely with stuff like the 3d view, where it was causing several errors which were not easily traceable about openGL. 
-
-The approach we are taking with qt widgets is using UI files, then converting them to python, and then using them in the main code with the models. 
-
 ## JSON format
 
 NeXus File-writer JSON stores an instrument's data in the format required by
