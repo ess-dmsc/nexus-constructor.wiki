@@ -59,7 +59,7 @@ The approach we are taking with qt widgets is using UI files, then converting th
 
 NeXus File-writer JSON stores an instrument's data in the format required by
 [ESS-DMSC's Nexus File-writer](https://github.com/ess-dmsc/kafka-to-nexus/)
-to produce a standard compliant [nexus file](https://www.nexusformat.org/).
+to produce a standard compliant [NeXus file](https://www.nexusformat.org/).
 
 See the nexus_constructor/json directory for implementation of saving to and loading from this format.
 
